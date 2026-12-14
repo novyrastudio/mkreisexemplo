@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mkreisexemplo.vercel.app/sitemap.xml
